@@ -1,102 +1,102 @@
 {
- "date": "2026-12-22",
- "updatedAt": "2026-12-22T10:49:53+08:00",
+ "date": "2026-12-23",
+ "updatedAt": "2026-12-23T09:38:26+08:00",
  "ai": true,
  "news": {
   "intl": [
    {
-    "title": "美國會通過晶片管制法案！輝達與台積電產能運用受限",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CWXh3ejlvMmtQV3VDRHlVNUlHOHVPZjB0NnUydzlSaTdUS1BSY3laa1FkRVAtYkYwQkpmSnRVbTJxWVoyRmZiWnZldnVDMjB0djNTenRicm9fZ9IBX0FVX3lxTE9OcGR4X3hWcnN3LVBBbFY0bmREd2hmZ2VDWVNOOXZrNDdCcF9XOEpobkl0cWhYejNDRTZXSkFjTXNyaGZNN28yWks0RFlteGNVclZIWnNoamR5b3BmQ3Zn?oc=5",
-    "source": "經濟日報",
-    "summary": "美國國會正式通過新一波晶片管制法案，不僅對輝達銷陸設限，連台積電的產能配置也受到美方規範。此舉將對全球半導體產業鏈與台廠佈局產生深遠影響。"
+    "title": "美股費半重挫5%！晶片管制衝擊台積電ADR",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hRW1qbU00c2pWYVU3U2V5VXJjSGtick1XeHdvSDdlN2VpOGFkazF5TTR6OFZld1pGVnZFSVdKYll1WXEyRGY2V3FtZk0zY2x0?oc=5",
+    "source": "UDN",
+    "summary": "美國最新晶片管制法案重挫科技股，引發費城半導體指數大跌5%，台積電ADR也同步走低4%。此波市場震盪打亂年末行情，投資人對半導體前景轉趨保守。"
    },
    {
-    "title": "烏軍連夜猛轟克里米亞大橋！鐵路遭擊中逾20次全面癱瘓",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA3VXg2bDNRUDJFV0dqWkJ2NmlJeVdlSEhwQUk2WWdObWpLR2d3cWpDa1lmcF9pRE1ZZkZPeTZNXzFfbElsZFdqOEhpVDlXM2NpT3JwT2Zpbmx0c2pqa2fSAUtBVV95cUxOUXcta3c5Q0JCX3c5TWFGSENCR0h3bEpBOU1zWlZxZXpZQlFjbW41XzdNcTZPektNZDR3RHRBcmlja1NXZ045ZkptU1k?oc=5",
-    "source": "ETtoday新聞雲",
-    "summary": "烏克蘭軍隊於夜間對克里米亞大橋發動猛烈轟炸，鐵路設施遭受超過20次精準擊中，導致交通全面癱瘓。這波攻擊再度重創俄軍在該地區的後勤補給線。"
+    "title": "烏克蘭國產彈道飛彈首立功！澤倫斯基宣布命中目標",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBDTm1YLXlhRm9lUm1iRjg3Z2Z2c0wzbUJpNWV3bHNEYlgwWUhPQy1RV2o2LVF1VW5HUk1vM2c1Z01HbndfMmNHeHV4ZXdvSXgyREt6T29ndkN1RTNZT1Uzb1RwRlViUdIBa0FVX3lxTE9mMXpVREFEQ3JkRzlQeG9MblhxUUxLQWNlb3d5MGhweVlyMTlGZEZ6cWE2SkdrcGNEUlFjUGJSeF9pbWxUNXVOVjJpTjRUX2NoX09sLUI4SlFKZ3AtaUEyUktabEpzNUJ1b1Nn?oc=5",
+    "source": "自由時報",
+    "summary": "烏克蘭總統澤倫斯基宣布，國產FP-7彈道飛彈首度實戰建功，成功打擊俄軍目標。這顯示烏國自主防衛與長程打擊能力取得重大突破。"
    },
    {
-    "title": "中國甘肅5.8地震釀62死、損6千房屋 專家點出經濟落後困境",
+    "title": "中國時隔11年再爆MERS釀1死！感染源不明",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HQllrdTc2U2tLXzcySXdzT2dHSzA2SnhpdTY2NkpKblpSWFJJRUpva084LVhOR0VnSjYyd1QyMTFYTkNFaGhxLUFrT1pCaU0?oc=5",
+    "source": "鉅亨網",
+    "summary": "中國時隔11年再度出現中東呼吸症候群（MERS）病例並造成1死，目前確切感染源仍成謎。這起病例引發外界對新型冠狀病毒及區域防疫安全的關注。"
+   },
+   {
+    "title": "中國甘肅5.8地震釀62死、6千屋損",
     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9aZXpQNzZ5TmhfaWVpOE1DZlB2LU9pS2FNSEYxRXNiZm9CZWRqRTBURTM0MVZteEtjRk9OaWJNOUp2NzdlLW9rTFpZRWxaUk1Kd0Z3UkVn?oc=5",
     "source": "LINE TODAY",
-    "summary": "中國甘肅發生規模5.8強震，造成62人死亡並損毀6千多棟房屋。分析指出，當地雖名義上已脫貧，但仍存有大量土坯房，凸顯經濟發展與基礎建設落後問題。"
+    "summary": "中國甘肅發生5.8強震，造成62人死亡及超過6,000棟房屋受損。分析指出，當地雖已宣布脫貧，但仍有大片土坯房，經濟與基礎建設落後導致災情慘重。"
    },
    {
-    "title": "菲律賓副總統莎拉遭15票罷黜！彈劾案牽動政壇忠誠與責任",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zNW81Qi1QeXZlTkMwMjk3aGVOYXF4bmpKYV9jclBaU0ZWMnozMjZBUTJoSmZobHNveG9QM2RRQW9aSnZlQ1U5RWtPMGMxeXF5S2MzZlFILUdhM3BySkZpek43VndiQdIBa0FVX3lxTFBram1fU29Ca05pTHUtWGU5ZGVMd3M5aV9fUnJ1dVNhcTF5eDFDR1hoRzVkRW9DRjZxcGdta2EzaFh2Y0FVMXcxV1VIaWZzMDItNGtqNjFwX09mTnByd3hYajk1RTlEdUVSejRn?oc=5",
-    "source": "轉角國際udn Global",
-    "summary": "菲律賓政壇爆發重大變局，副總統莎拉．杜特蒂遭到參議院以15票罷黜。此彈劾案不僅反映當地激烈的政治角力，也對民主體制中的責任政治帶來考驗。"
-   },
-   {
-    "title": "中國主導AI版一帶一路啟動！拉攏37國力抗美國科技霸權",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlZDdNcmM5WEFpQWljR1hfdjRwNWotRk5YSmlRSkw4ZFBObW9PUDZFOEE1ckVyV0pDR3dtYXdiTWp3Q1RYczFEXzVPSmJkaklxbjhUTzM1STBfMWkwUE9JY1dGQ1VlTUF1UU53XzF3?oc=5",
+    "title": "川普大挫敗！38兆國防授權法案卡關",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16Q3VzTXlSV19iZkY3WXBKWkR6S09lSm1oOU9kVmpmYWduSkprdGc4b19PRHBaZTl5azZhVEg5cGFLdU5IY1lzUk1qbUVsX1FvZUZOb0s4Z1V2VnlkNlROeEZmdHdFSllJUk95UXF3?oc=5",
     "source": "中時新聞網",
-    "summary": "中國正式啟動人工智慧版本的「一帶一路」，成功拉攏37個國家加入合作。此舉旨在擴大其科技影響力，並與美國在全球科技霸權的競逐中抗衡。"
+    "summary": "美國38兆國防授權法案驚傳卡關，恐將終結長達65年的連續通過紀錄。這對川普政府的國防與預算政策是一大挫敗，後續發展備受國際關注。"
    }
   ],
   "tw": [
    {
-    "title": "大陸冷氣團強襲！10縣市發布低溫特報、下探10度",
-    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB6MTA0UnRhR2VRalFSbjEtM2h6VHpaVHBwRTZqbGNsSUloVG1BbGpMVzNLUHNubF9sZi03M0lIdHByQlhST20zd9IBTEFVX3lxTE1QZkRBQWNGVkRSV04yNGhKeEUtVnk0X2wtNzUwZlg5cTZiYXRJYlVJOUdhc3dWMzNDUXV1c2Z5Z0lScDhyNG9mRV9hYlI?oc=5",
+    "title": "今氣溫回暖！連假恐急凍轉雨迎首波寒流",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9BNW9PU2VlWVN1Z3pBM3N0d2ZWUTgxZ3ZlX1NnY2tobzEycTVqOUctak85NURRUFV3LVZ3R2VUb216RmJvTEhLUdIBTEFVX3lxTFB1Q0VPdEprRnhOTEdIUmFadmJySmtTN3l0WVZaTW5vTk5wYy1ZOElBZDl4NHRsQTc4UmV5V1BHdkNzNXNSYUZKLWZmbWc?oc=5",
     "source": "三立新聞",
-    "summary": "強烈大陸冷氣團南下影響全台，氣象署針對全台10縣市發布低溫特報，各地氣溫明顯下滑，部分地區甚至可能出現10度左右的低溫。民眾應做好禦寒準備。"
+    "summary": "氣象專家示警，今雖短暫回暖，但週末假期將面臨急凍轉雨，低溫恐下探9度，迎來今年首波寒流挑戰。民眾應做好防寒準備，注意氣溫劇烈變化。"
    },
    {
-    "title": "基隆政壇震撼！國民黨2資深議員宣布退黨、衝擊議長選舉",
-    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsYXY2NmpnRlZSZVJacmptM1hadmx3QW1IZTl0SFZtRU43OHRwUzVoLWpacm0weWo3a1QtREEzeXNjc2lxMDhqeGFKUU9qMUg2Rm840gFYQVVfeXFMT2stR1BhWDFWNGJmRzJLdjlhTGNwOFgzLTlkaVlZM3ZIdm1tSndIaXQxRlAyZXQ3b3hTa1p2eVJXNUFfcGIxZ2Y5U2VKdlRJTVhwcnlpMTlvZg?oc=5",
+    "title": "警車趕支援釀禍！碰撞機車致大學生喪命",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40TXlRMXc3MHJaZi1vQWxFUU00OEc0LTNBQ2ZzWUFnUDZnckNUQnlEQVM4alV5UlVMbDFsOW5HOWxERFlBR3BTWTJaQ1VsbmRTVF8xam5n?oc=5",
+    "source": "東森新聞",
+    "summary": "警車在鳴笛趕往支援途中發生交通意外，與機車發生碰撞，導致一名21歲大學生不幸喪命。確切車禍肇事原因與責任歸屬正由警方調查中。"
+   },
+   {
+    "title": "大樂透頭獎1億元一注獨得！獎落台北信義區",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FbTFGY2tWMzlSZ3M0TzdJSEdfMW4xeVYxTWdaRTRsU05tMzIyYkNFSHhFQzhjblR6MlBUTDNLN2JJeVFMX2x4bDFfcWtqbW1I?oc=5",
     "source": "UDN",
-    "summary": "基隆市政壇傳出震撼彈，國民黨兩名資深議員無預警宣佈退黨。此舉不僅對地方政壇投下震撼彈，也直接衝擊即將到來的議長選舉布局。"
+    "summary": "最新一期大樂透頭獎開出1億元，由一人獨得，幸運獎落台北市信義區。彩券行業者與民眾紛紛關注這位幸運得主的誕生。"
    },
    {
-    "title": "空軍戰力升級！3架F-16V新戰機抵台、首見雙座機型",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxXy15M0Jwc3c2UmxSaV96alZNSzRZYUpXUXZqX2MyWUR6MDlIc2piNjRzOGxYRkxFVmZFTkNlM004ZE5kMERhSndkMkFJSHFfRXZYY0Vqbw?oc=5",
-    "source": "東森新聞",
-    "summary": "我國空軍迎來最新戰力，3架全新的F-16V戰機順利抵達台灣，其中包含首見的雙座新機型。軍方出動4架F-16A升空迎接，大幅提升空防嚇阻能力。"
+    "title": "泰山家具行凌晨大火！5千平方公尺廠房陷火海",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFByc2ZIRl8zeXhDTXh6bW1hOWE2YjJ4X0E1Z0tFcnl4by1ZWS1zNVJQQnh5U2VOcWpwVWZVQ3gxZ3RTQ0Q1d2xha0dmZFpCanhI0gFWQVVfeXFMTVZDa256bjNjWVFINWd2MFBZcmRGYkNEV1FoV0c1c2ZDOXhoT0xyV2MzZ1ZJTXo0YTc2NTc2VTVNWUc0UkZVY25jeUU3Umc0bThPNW5jbnc?oc=5",
+    "source": "UDN",
+    "summary": "新北市泰山區一間家具行在凌晨發生大火，火勢迅速延燒3間廠房，燃燒面積達5,000平方公尺。消防人員正全力灌救，詳細起火原因尚待釐清。"
    },
    {
-    "title": "長輩福音！16縣市推「免申請直接全額代繳」健保費",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BVGE5aTFaTUthLXQxZXgyVjNmVjFGOGxIXzdFakM0MGFCOURTODZTVEdndG55cGdNeFVzOGFvMUFCVFVoc2ZWVnRET1h2SllU?oc=5",
-    "source": "風傳媒",
-    "summary": "全台有16個縣市宣布加碼福利，針對在地長輩祭出不用繳健保費措施，採用「免申請直接全額代繳」方式減輕家庭負擔。各縣市補助方案引發民眾高度關注。"
-   },
-   {
-    "title": "地牛翻身！台東外海18:57發生規模4.3地震",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBaa0pxWmJDSzRsaTFhRmZVYk16UV9QcGcwNHdxblF2ZThpMTluVjZCSnVsYXRHdXZhWm9CSG10RmJ4YzlKbFU5TWdfT3paYXcwVFJtOA?oc=5",
-    "source": "東森新聞",
-    "summary": "台東外海於傍晚18時57分發生芮氏規模4.3的有感地震，全台部分地區觀測到相應震度。目前氣象署正持續監測後續地牛活動，暫無災情傳出。"
+    "title": "首例本土茲卡接觸者皆陰性 擴大採檢",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZaVFhaFl1ZXprQmlJbW5iRjlVZ1BzbERUWHhVLUpaRy1NbEYyNklGdzNNN2t5T1N3Nkw4bmRPaTBydVRUNkFpbWN1TGxyUnJj0gFWQVVfeXFMTVNza19HbjJFd3o3ZFd6YUpKbkpWX3U4aEdTVHk0b25yNTZVSU1saE1rMXY2bjVYUkduUWhXcTN6T2htUWQyVXU1cWZIT0dJdmoyYjlTUlE?oc=5",
+    "source": "UDN",
+    "summary": "國內出現首例本土茲卡病例，衛生單位匡列12名密切接觸者檢驗皆為陰性，並擴大採檢199人、捕捉病媒蚊檢測也均呈陰性。防疫單位持續監控疫情發展。"
    }
   ],
   "kl": [
    {
-    "title": "改善通勤！謝國樑再赴北市府轉運站視察、研議三大措施",
+    "title": "基隆第三處社區語言治療中心安樂區啟用",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBhYzg3Qy1OUTJCM2tGQTFyWndyelJ2MlBqWFpoaDdvVXRwd3pnMG5xcGZ1VFF4bWlWejJpaG90cWxpaWdFS0czN3pvVk1RWm8tbEJoZHlDOFU0Q2FMVlE?oc=5",
+    "source": "基隆市政府",
+    "summary": "基隆市第三處社區語言治療中心於安樂區正式啟用，市長謝國樑期盼藉此深化在地早療服務，讓發展遲緩兒童能就近獲得專業的療育資源。"
+   },
+   {
+    "title": "謝國樑再赴北市府轉運站視察研議通勤改善",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VcUh2UnR0N2NqeXNBMDF2eHMzMXVGeGRqN0ZKbWdsYTU3MkY5U0dxRllpcktiYnF6dFIzN1hUb3hLR25aSHJoSkxINUZfWXZjQVlzUU9pM2REd1YwRUE?oc=5",
     "source": "基隆市政府",
-    "summary": "為解決基隆通勤族往返台北的交通痛點，市長謝國樑再度親赴北市府轉運站實地視察。市府團隊針對候車情形研議三大改善措施，全力優化市民日常通勤品質。"
+    "summary": "基隆市長謝國樑再度前往台北市府轉運站實地視察市民候車情形，並與相關單位研議三大具體措施，持續改善基隆通勤族的搭車效率與品質。"
    },
    {
-    "title": "延攬兒少權益倡議者！謝國樑宣布徐妮妮出任基隆市兒少處長",
-    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE12Z0w3VmhTd0RTenlSZUhIc0JXZU14NEVyUWZpVGtmYS1nWXZoeXpCdmppdTBNbzNLdWtjQ3I5dW1JUQ?oc=5",
-    "source": "墨新聞-MORE News",
-    "summary": "為強化市府對兒童及少年權益的推動與照顧，市長謝國樑正式延攬兒少權益倡議者徐妮妮出任基隆市兒少處長。期盼借重其專業，為基隆市注入全新社福動能。"
-   },
-   {
-    "title": "出席基北北桃首長會議！謝國樑：穩步推進基捷、帶動產業翻轉",
+    "title": "謝國樑出席基北北桃會議推進基隆捷運",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VY2pPcVQwLTFCcW9oYkdrbDVlNzhYRWpCQndpT05zQWo1azI3S0p0U3kxWnVueXVaRHNiZHI0SkZUQmM1RnB5MVVFeUZtQXVtUE05czBqbWVlQWFlZmc?oc=5",
     "source": "基隆市政府",
-    "summary": "市長謝國樑出席基北北桃市長層級會議，會中強調基隆捷運正穩步推進中。市府將持續攜手鄰近縣市打造智慧科技園區，全面帶動在地產業升級與就業雙翻轉。"
+    "summary": "謝國樑出席基北北桃市長層級會議，強調基隆捷運正穩步推進，期盼攜手打造智慧科技園區，帶動基隆的產業發展與就業機會雙雙翻轉。"
    },
    {
-    "title": "信義中繼市場正式動工！謝國樑盼兼顧攤商營運與商圈發展",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FOV82WFhWSk5DZEJHLXU4VERPdDY4aG1zSE9sVld1UGpqWnlIUXBrdzBZa1dReGx0ZlhvRDJDS1RZN25YLUFxNG9hbkpNRS1wamJFX0JhY0xRa2JyZUE?oc=5",
-    "source": "基隆市政府",
-    "summary": "基隆市信義中繼市場於今日正式動工，市長謝國樑親臨主持。他期盼在工程期間兼顧攤商正常營運與商圈繁榮，為基隆傳統市場改建寫下全新里程碑。"
+    "title": "國民黨兩基隆議員退黨 謝國樑回應了",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nS09pbFpFc2JMMkxkZFJyNlZKNEFuR1NMYzBtejVfYmpQeW53MXg0anlzc3pZNGR6b3F5N0VVV29kVGJOaHh2SE9JbDRRM1djWlhz?oc=5",
+    "source": "UDN",
+    "summary": "針對國民黨兩位基隆市議員宣佈退黨，市長謝國樑回應表示，此事件與正副議長選舉有關，但與黨中央的整體路線無關，市府將持續傾聽地方聲音。"
    },
    {
-    "title": "三年佈建12處停車場！中和路200巷下週起新增車位",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoeHdlYXgyQjgwdnQ4RkUwLVpENUdNN2wzYk9HZC1tTVgxUHdhUHBRQ0twT21xNWdxaXhfRTB1dVJVbmFHalVzVDRjSmJyX01TOWJSQWdMS1BjLW9hcUE?oc=5",
+    "title": "三年佈建12處停車場 中和路巷弄新增車位",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNY1RJTW1Gb3FORERucy1SN09Lb0RRdDY1VFFvVElzb0ExLTRNajFOUVg2eDNQbGxMRHI2S2tCa3N6Q1pDd1YzcGdqZkIxNDl4R3lWQ1RCLTJLOWVoQTh1MjZvZVhYQQ?oc=5",
     "source": "基隆市政府",
-    "summary": "市府積極解決停車空間不足問題，市長謝國樑上任三年內已成功佈建12處公有停車場。其中中和路200巷停車場將於下週起新增45格汽車位及25格機車位。"
+    "summary": "基隆市府持續推動停車改善，謝國樑上任三年內已積極佈建12處公有停車場。其中中和路200巷停車場將於下週起新增汽車與機車位，緩解在地停車需求。"
    }
   ]
  }
